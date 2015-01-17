@@ -1,1 +1,1 @@
-Welcome to the Surat wiki!
+Mengapa saya memilih untuk membuat artikel tentang surat?
