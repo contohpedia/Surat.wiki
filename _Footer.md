@@ -1,1 +1,1 @@
-[Encyclopedia Contoh](http://www.contohpedia.com) | [Cara Membuat](http://www.iqbalplus.com)
+[Encyclopedia Contoh](http://www.contohpedia.com)
