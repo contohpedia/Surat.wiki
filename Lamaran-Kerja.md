@@ -1,1 +1,1 @@
-Pentingnya surat lamaran kerja dalam kehidupan sehari-hari
+Pentingnya surat lamaran kerja dalam kehidupan sehari-hari, setiap orang mempunyai kesempatan yang saya dalam membuat sebuah surat lamaran kerja, ada baiknya ketika [Surat Lamaran Kerja](https://github.com/contohpedia/Surat/wiki/Lamaran-Kerja) dibuat, tidak satupun dari kita yang mencoba melakukan sesuatu secara sembarangan.
